@@ -1,4 +1,0 @@
-Welcome to the HotPotato wiki!
-* Installing HotPotato
-* Setup an arena
-* tba..
