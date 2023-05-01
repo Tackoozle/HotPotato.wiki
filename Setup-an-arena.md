@@ -11,18 +11,18 @@ Now you can edit everything using **/hotpotato set <arena> <option> <value>**. P
 * maxTags - the maximum tags the potatotime will be reduced by reducePerTag value (25)
 * barColor - color of the bossbar
 * barStyle - style of the bossbar
-* region - the worldguard region the players are in (wip)
-* world - the world for the worldguard region (wip)
 * active - sets the arena active (true/false)
 * lobbyPoint - the location where players will be teleported after the game (here)
 * gamePoint - the location where players will be teleported on game start (here)
 * sign - creates a joinsign. you need to look on a sign (add/remove)
+* tagSound - sound when someone gets tagged
 
 Notes:
 * the arena is autosaving after each change
 * all default values can be set in the config. they will only apply for new arenas
 * when you want no saveTime, set it to 0
 * the patotoTime must be greater than maxTags * reducePerTag
-* values like barColor, barStyle, worlds are tabcompletable
+* values like barColor, barStyle, tagSound are tabcompletable
 * the value for the location must be here (for now atleast)
+* you can add an unlimited amount of sign
 
